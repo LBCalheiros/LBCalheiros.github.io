@@ -113,3 +113,58 @@
     grid-template-columns: 1fr;
   }
 }
+
+.habilidades {
+  margin-bottom: 60px;
+}
+
+.habilidades-titulo {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: #8f8f8f;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.habilidades-grupo {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 10px 20px;
+  align-items: start;
+  margin-bottom: 14px;
+}
+
+.habilidades-rotulo {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: #525252;
+  padding-top: 5px;
+}
+
+.habilidades .empresa-habilidades li {
+  background: #f5f5f4;
+}
+
+.empresa-detalhes p {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: #525252;
+}
+
+.empresa-detalhes p + p {
+  margin-top: 10px;
+}
+
+.projetos {
+  padding-top: 0;
+}
+
+@media (max-width: 800px) {
+  .habilidades-grupo {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .habilidades-rotulo {
+    padding-top: 0;
+  }
+}
